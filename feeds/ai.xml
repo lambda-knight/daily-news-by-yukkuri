@@ -26,6 +26,42 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【速報】米規制で中国AI計算力45%減・AIがVP≠VNP証明を主張 2026/11/29</title>
+      <description>2026年11月29日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+米国の遠隔利用規制で中国AIの計算力が約45%打撃（Moonshot の契約解約・GLM-5.5 延期）、Anthropic と OpenAI の VP≠VNP 証明の主張、Aaronson 氏の暗号をめぐる発言、OpenAI の Apple への反訴、レーザー不要のイオンゲートとマヨラナ量子ビット、College Board の侵害まで扱いました。
+
+▼ 今日のトピック
+・米国の遠隔利用規制：中国AIの計算力45%減と開発の遅れ
+・数学：AnthropicとOpenAIがVP≠VNPの証明を主張（Lean 4、未検証）
+・暗号：Aaronson氏「AIラボが暗号の爆弾を握る」（RSA破りではない）
+・OpenAI：Appleに反訴、取引先への圧力を主張
+・量子コンピュータ：Sussex・Universal Quantum、レーザー不要のイオン2量子ビットゲート
+・量子コンピュータ：QuTech、マヨラナ量子ビットのコヒーレント制御（Nature）
+・セキュリティ：College Board、AIツールで登録ページの脆弱性を突かれる
+・セキュリティ：最近のインシデント一覧（Todoist / JPMorgan Chase / Visa・Mastercard / 無保護DB 35億件 / Tigerfish / USA Today）
+
+▼ 参考記事・ソース
+・Seoul Economic Daily — US curbs wipe out 45 percent of China's AI computing power: https://en.sedaily.com/world/2026/11/27/us-curbs-wipe-out-45-percent-of-chinas-ai-computing-power
+・CNBC — Nvidia, China AI chip remote access: https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html
+・Interesting Engineering — Claude proves VP not VNP (Valiant conjecture): https://interestingengineering.com/ai-robotics/claude-proves-vp-not-vnp-valiant-conjecture
+・TNW — Scott Aaronson, AI labs, cryptography and RSA rumours: https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours
+・The Quantum Insider — Encryption upgrade needs a backup plan: https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/
+・TechCrunch — OpenAI's new countersuit accuses Apple of unlawfully pressuring vendors: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+・Quantum Computing Report — University of Sussex and Universal Quantum demonstrate laser-free axial-mode entangling gate: https://quantumcomputingreport.com/university-of-sussex-and-universal-quantum-demonstrate-laser-free-axial-mode-entangling-gate-on-doppler-cooled-trapped-ions/
+・Quantum Computing Report — QuTech demonstrates coherent control of a Majorana-based qubit: https://quantumcomputingreport.com/qutech-demonstrates-coherent-control-of-a-majorana-based-qubit-in-coupled-kitaev-chains/
+・BleepingComputer — College Board confirms data breach after unauthorized password changes: https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+・Privacy Guides — Data breach roundup Nov 20–26, 2026: https://privacyguides.org/news/2026/11/27/data-breach-roundup-nov-20-26-2026
+・Wired — 3 billion usernames, passwords and documents leaked online（要旨のみ）: https://www.wired.com/story/3-billion-usernames-passwords-and-documents-leaked-online/
+・Cybernews — USA Today hacker data breach（要旨のみ）: https://cybernews.com/security/usa-today-hacker-data-breach/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-11-29-ai/ai_yukkuri.m4a" length="5986645" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】Nvidiaが東南アジア4か国へ出荷停止・米空軍クラウド侵害 2026/11/28</title>
       <description>2026年11月28日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
 Nvidia の東南アジア向け出荷停止（中国のAI計算能力の約24%を担う遠隔利用の抜け道）、AIブームで急増する天然ガス発電、英国のデータセンター政策、通信機器の最大18か月待ち、qLDPC 向けマジックステート工場、米空軍 Cloud One の侵害報道まで扱いました。
