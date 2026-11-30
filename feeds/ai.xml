@@ -26,6 +26,43 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【速報】Anthropicが学習延期、AI自己改善に60〜90日の待機期間を提唱 ほか 2026/12/01</title>
+      <description>2026年12月1日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+Anthropic の6週間の学習延期と再帰的自己改善の待機期間案、Gemini 4 Argon と自律ラボによる新反応の発見、Nvidia の輸出管理強化、Google のAI学習オプトアウト、損益分岐を超えた自律型量子誤り訂正、Riverlane の調達、AIで自動化された React2Keys 攻撃まで扱いました。
+
+▼ 今日のトピック
+・Anthropic：次期モデルの学習を延期、自己改善に「待機期間」を提唱
+・Google×Molecule.one：AIと自律ラボが医薬品向けの新反応を発見
+・Nvidia：輸出管理を強化、海外クラウド顧客にGPU監視ソフトを義務化（Gigabyte の説明も）
+・Google：検索履歴を残したままAI学習への利用だけ拒否できる設定
+・量子コンピュータ：2チームが3D空洞で損益分岐を超える自律型誤り訂正（Nature Physics）
+・量子コンピュータ：Riverlane、誤り訂正の専業で1.4億ドル調達
+・セキュリティ：React2Keys、AIで自動化した攻撃が400組織の鍵を窃取
+・セキュリティ：最近のインシデント一覧（easyDNS / Jagex / Pacific Blue Cross / WP Rocket / Godfather Tech）
+
+▼ 参考記事・ソース
+・TechCrunch — Anthropic delays its next AI model as Amodei calls for laws to slow the frontier: https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+・TechCrunch — New AI-driven chemistry discovery points the way to 'alien science': https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+・TechCrunch — Nvidia tightens chip controls with new hires and tracking requirements: https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+・TechCrunch — Taiwan's Gigabyte says Nvidia server reportedly in China was shipped to Malaysia: https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/
+・TechCrunch — Google backtracks on controversial AI training policy: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+・Quantum Computing Report — Two research teams achieve beyond-break-even autonomous quantum error correction in 3D microwave cavities: https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/
+・The Quantum Insider — Riverlane raises $140 million Series D funding: https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/
+・BleepingComputer — AI-powered React2Keys campaign steals secrets from 400 organizations: https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
+・BleepingComputer — easyDNS data breach exposes customer personal info, AWS keys: https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
+・BleepingComputer — RuneScape devs warn players to change their passwords after breach: https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/
+・BleepingComputer — Insurance provider Pacific Blue Cross investigates cyberattack: https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
+・BleepingComputer — Hackers exploit critical WordPress WP Rocket flaw to breach sites: https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/
+・The Hacker News — Android malware targets 182 banks（要旨のみ）: https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-01-ai/ai_yukkuri.m4a" length="5793915" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】米規制で中国AI計算力45%減・AIがVP≠VNP証明を主張 2026/11/29</title>
       <description>2026年11月29日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
 米国の遠隔利用規制で中国AIの計算力が約45%打撃（Moonshot の契約解約・GLM-5.5 延期）、Anthropic と OpenAI の VP≠VNP 証明の主張、Aaronson 氏の暗号をめぐる発言、OpenAI の Apple への反訴、レーザー不要のイオンゲートとマヨラナ量子ビット、College Board の侵害まで扱いました。
