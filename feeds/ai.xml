@@ -540,6 +540,286 @@ Anthropic が Claude での暗号解読研究を全面禁止、Niantic Spatial �
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>【速報】OpenAIが「停止点」を提唱、HashiCorpに署名鍵流出の恐れ ほか 2026/12/08</title>
+      <description>2026年12月8日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+OpenAI の Pachocki 首席科学者が語った「停止点」とパープレキシティ公開、Anthropic の反応、学校銃撃訴訟での棄却申し立て、Cohere の文字起こしモデル、QuantWare の垂直配線 VIO、Rigetti と Anderon の300mm製造、HashiCorp の GitHub 侵害、Exchange Server のゼロデイまで扱いました。
+
+▼ 今日のトピック
+・OpenAI首席科学者：「停止点を設けるべき」、事前学習の指標を各社共通の物差しに
+・OpenAI：Tumbler Ridge学校銃撃訴訟で「通報の法的義務はない」と棄却を申し立て
+・Cohere：文字起こしモデルTranscribe 2と、端末で動く4.5億パラメータのNano
+・量子コンピュータ：QuantWare、垂直配線のVIOで1万量子ビット機を2028年に計画
+・量子コンピュータ：Rigetti、Anderonの300mmラインで超伝導チップを製造
+・セキュリティ：HashiCorpのGitHubが侵害、リリース署名鍵が流出した恐れ
+・セキュリティ：Exchange ServerのゼロデイCVE-2026-145693が悪用中、修正なし
+・セキュリティ：最近のインシデント一覧（TeamViewer / NRG Energy / DoorDash / ARTEX / Apereo CAS）
+
+▼ 参考記事・ソース
+・MIT Technology Review — OpenAI's chief scientist: We must establish a stopping point: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+・Anthropic — Measuring capabilities and pacing the frontier: https://anthropic.com/research/measuring-capabilities-pacing-frontier
+・TechCrunch — OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations: https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+・TechCrunch — Cohere updates its open source transcription model, launches a nano version: https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+・Quantum Computing Report — QuantWare releases technical whitepaper detailing VIO 3D QPU scaling benchmarks and 2027-2028 hardware roadmap: https://quantumcomputingreport.com/quantware-releases-technical-whitepaper-detailing-vio-3d-qpu-scaling-benchmarks-and-2027-2028-hardware-roadmap/
+・Quantum Computing Report — Anderon and Rigetti Computing sign 300mm wafer manufacturing agreement following first processor tapeout: https://quantumcomputingreport.com/anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement-following-first-processor-tapeout/
+・The Quantum Insider — Rigetti taps Anderon foundry to make superconducting quantum chips: https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/
+・BleepingComputer — HashiCorp GitHub breach exposes keys used to publish software: https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+・BleepingComputer — Microsoft warns of Exchange Server zero-day exploited in attacks: https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+・BleepingComputer — TeamViewer urges customers to patch max severity RCE chain: https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+・The Hacker News — TeamViewer warns of critical CVSS 10.0 flaw: https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+・BleepingComputer — NRG Energy discloses data breach exposing customer information: https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/
+・BleepingComputer — DoorDash hack allegedly exposed 274 million email addresses: https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/
+・BleepingComputer — ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers: https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+・The Hacker News — AI-assisted hacker breaches Apereo CAS: https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-08/ai_yukkuri.m4a" length="5354284" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】AI文章検出Pangramが「判定は無謬でない」、FBIがAI攻撃に警告 ほか 2026/12/07</title>
+      <description>2026年12月7日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+AI文章検出 Pangram の CEO が認めた誤判定と弱点、カリフォルニア州の「人間の担当者を求める権利」（AB 1609）、TSMC のアリゾナ追加投資、英国 ProQure の量子11社配分、Xanadu・Rolls-Royce・AMD の40量子ビット流体回路の模擬、FBI の AI 攻撃への公示、Mixpanel の新たな侵害まで扱いました。
+
+▼ 今日のトピック
+・Pangram：AI文章検出のCEO「判定は無謬ではない」、人とAIの混在文が最大の弱点
+・カリフォルニア州：大企業に「人間の担当者」へ15分以内につなぐ努力を義務化
+・TSMC：アリゾナに1,000億ドル追加、米国投資は累計2,650億ドルに
+・量子コンピュータ：英国ProQure第1期、11社に1億4,000万ポンド超
+・量子コンピュータ：XanaduとRolls-Royce、航空流体の40量子ビット回路をスパコンで模擬
+・セキュリティ：FBI、AIで自動化した攻撃に「対応も自動化を」と公示
+・セキュリティ：Mixpanelが新たな侵害、APIの秘密鍵認証を停止
+・セキュリティ：最近のインシデント一覧（DoorDash / 米国法曹協会 / Principal Financial Group / Monash IVF / 偽 Meta Ads Manager アプリ / IDScan.net）
+
+▼ 参考記事・ソース
+・TechCrunch — Pangram CEO says we should 'not pretend' its AI detector is 'infallible': https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+・Ars Technica — California to chatbot-weary customers: Starting in 2027, you can demand a human agent: https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
+・Office of the Governor — Governor Newsom signs commonsense legislation to make your life easier: https://www.gov.ca.gov/2026/09/28/governor-newsom-signs-commonsense-legislation-to-make-your-life-easier/
+・Quarles — Please Hold (For No Longer Than Fifteen Minutes): https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots
+・HLC — California enacts new human requirements for AI customer service: https://hlc.com/en/publications/california-enacts-new-human-requirements-for-ai-customer-service
+・TechCrunch — TSMC adds $100B to Arizona factory because everyone is thirsty for chips: https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+・The Quantum Insider — UK backs 11 firms with £140 million to build and test quantum computers: https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/
+・The Quantum Insider — UK government selects Quantinuum to advance fault-tolerant quantum computing: https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/
+・Quantum Computing Report — UK government awards over £140 million across 11 quantum computing firms under ProQure Phase 1: https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/
+・Quantum Computing Report — Xanadu, Rolls-Royce and AMD simulate 40-qubit aerospace fluid dynamics block encoding on ORNL's Lux supercomputer: https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/
+・BleepingComputer — FBI urges automated defenses against AI-powered cyberattacks: https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+・The Hacker News — FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+・BleepingComputer — Mixpanel discloses new security breach impacting customers: https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/
+・BleepingComputer — DoorDash discloses data breach caused by AI-powered cyberattack: https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+・BleepingComputer — American Bar Association battles AI-powered cyberattack: https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/
+・BleepingComputer — Principal Financial Group hit by cyberattack, takes systems offline: https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/
+・BleepingComputer — Monash IVF data breach exposes fertility, patient data: https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
+・BleepingComputer — Fake Meta Ads Manager apps in App Store stole Facebook accounts: https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/
+・Krebs on Security — Lawmakers Probe Data Security at ID Verification Firms: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-07/ai_yukkuri.m4a" length="5428412" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】Nvidiaが「経営陣の姿勢」を不備と開示、OpenAI外部評価に異議 ほか 2026/12/06</title>
+      <description>2026年12月6日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+Nvidia の10-Q延期と内部統制の重大な不備、OpenAI の外部安全評価をめぐる Apollo Research との対立、YouTube の完全AI生成楽曲の分配除外、IBM の構造化整数の量子因数分解、VTT と IQM の150量子ビット機、Anthropic と OpenAI による暗号の弱点の確認、GL.iNet のリバースシェル問題まで扱いました。
+
+▼ 今日のトピック
+・Nvidia：10-Qを延期、「経営陣の姿勢」を内部統制の重大な不備と開示
+・OpenAI：外部評価機関Apolloが「約束したアクセスが得られない」
+・YouTube：完全にAIで作った楽曲をサブスクの分配から外す
+・量子コンピュータ：IBM、構造化整数N=A²Bの因数分解に要る資源を5割以上削減
+・量子コンピュータ：VTTとIQM、150量子ビットの超伝導機をフィンランドで稼働
+・暗号続報：AnthropicとOpenAIが「弱点の発見者は自社」と確認
+・セキュリティ：GL.iNet、侵害対応中に顧客ルーターへリバースシェルを張ったと認める
+・セキュリティ：最近のインシデント一覧（G.SKILL / PingIDM・Azure API Management / EAGERBEE / UltraMob / CTM360）
+
+▼ 参考記事・ソース
+・TechCrunch — In new SEC filing, Nvidia faults its own bosses as Huang probe continues: https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+・TechCrunch — Jensen Huang does not recall: https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+・TechCrunch — OpenAI is restricting its independent evaluators, Apollo Research exec says: https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+・TechCrunch — YouTube says it's cutting off 'fully AI' tracks from subscription payouts: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+・Quantum Computing Report — IBM Research cuts logical qubit and Toffoli gate costs by over 50% for structured integer factoring: https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/
+・Quantum Computing Report — VTT and IQM commission 150-qubit superconducting quantum computer in Espoo: https://quantumcomputingreport.com/vtt-and-iqm-commission-150-qubit-superconducting-quantum-computer-in-espoo/
+・BleepingComputer — Anthropic, OpenAI confirm flaws in cryptography securing the internet: https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+・BleepingComputer — GL.iNet admits using reverse shells on routers during breach response: https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+・BleepingComputer — G.SKILL website hacked to distribute malware in software downloads: https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
+・The Hacker News — CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+・The Hacker News — Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin: https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
+・The Hacker News — Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months: https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html
+・BleepingComputer — CTM360: Fake Google Play and App Store pages push casino scams: https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-06/ai_yukkuri.m4a" length="5346487" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】OpenAI売上が目標2割未達とWSJ報道、ChromeがP-256のCA鍵を不信任 ほか 2026/12/05</title>
+      <description>2026年12月5日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+OpenAI の年換算売上が約500億ドルで横ばいとの WSJ 報道と市場の反応、Cognition の評価額780億ドル、自己複製する AI エージェントを阻む「支払い」の壁、Anthropic の創薬参入、Alice &amp; Bob の猫量子ビットの GPU 復号、Chrome の P-256 CA 不信任とビットコイン急落、Woolworths の顧客データ侵害、TeamCity の認証バイパスまで扱いました。
+
+▼ 今日のトピック
+・OpenAI：年換算売上が約500億ドルで横ばい、四半期目標を約20%下回るとWSJ報道
+・Cognition：年内3回目の調達で評価額780億ドル、Devinの売上は年換算14億ドル超
+・自己複製するAIエージェント：最大の壁は計算資源の支払い
+・Anthropicが創薬に参入、製薬大手は「少しずつ浸透」
+・量子コンピュータ：Alice &amp; Bob、猫量子ビットの誤り訂正をGPUで1マイクロ秒以内に復号
+・暗号続報：Chromeが2027年3月15日からP-256のCA鍵を不信任、ビットコインは2年ぶり安値
+・セキュリティ：Woolworths、約1,400万件の顧客データベースに侵入
+・セキュリティ：JetBrains TeamCityの認証バイパス、公開の約1日後に悪用の試み
+・セキュリティ：最近のインシデント一覧（OpenEMR / Meta / Acronis / Veeam / Zimbra / YouTube 820本）
+
+▼ 参考記事・ソース
+・The Next Web — OpenAI revenue target miss (WSJ): https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall
+・CNBC — OpenAI revenue target (WSJ): https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+・CNBC — Anthropic will join the Nasdaq-100 on Dec. 21: https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html
+・CNBC — Anthropic rises 8%, closing above $111.50 debut price: https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html
+・The Next Web — Cognition $3B round at $78B valuation: https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin
+・TechCrunch — The biggest obstacle to runaway AI is paying for compute: https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/
+・MIT Technology Review — Here's how AI is hijacking the drug industry from the inside: https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+・Alice &amp; Bob — GPU decoding of LDPC-cat codes with NVIDIA NVQLink: https://alice-bob.com/blog/gpu-decoding-ldpc-cat-codes-nvidia-nvqlink/
+・The Qubit Report — December 3, 2026: https://thequbitreport.com/the-qubit-report/2026/12/03/the-qubit-report-december-3-2026/
+・The Quantum Insider — Alice &amp; Bob joins HPE Quantum Scaling Alliance: https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/
+・BleepingComputer — Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings: https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
+・TechJuice — Bitcoin hits a two-year low as AI fears put encryption in focus: https://www.techjuice.pk/bitcoin-hits-a-two-year-low-as-ai-fears-put-encryption-in-focus/
+・BleepingComputer — Woolworths discloses data breach affecting 14 million Australians: https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/
+・BleepingComputer — Critical JetBrains TeamCity flaw exploited to hijack build agents: https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
+・BleepingComputer — OpenEMR healthcare software bugs exploited for credential theft: https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/
+・BleepingComputer — Meta faces massive EU fine over Facebook, Instagram scam ads: https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/
+・The Hacker News — Hackers target Acronis Backup plugin: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+・BleepingComputer — Hackers now exploiting critical Veeam flaws patched in August: https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/
+・The Hacker News — New unpatched Zimbra flaw lets hackers keep mailbox access: https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+・BleepingComputer — Hackers use 820 YouTube videos to spread Roblox-themed malware: https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-05/ai_yukkuri.m4a" length="7102819" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】Copilotにゼロクリック攻撃、OpenAI新モデルが歴史の謎を20分で解く ほか 2026/12/04</title>
+      <description>2026年12月4日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+破産した Character.AI の会話データに1,000万ドルの入札（続報）、OpenAI 最新モデルが匿名スケッチブックの作者を約20分で特定、SpaceX の軌道データセンター、Nvidia ファン氏の上院証言、Quandela の1.3億ユーロ調達、Qarakal の68ナノ秒リセット、Microsoft 365 Copilot の ReLeak、Entra ID のデバイスコード・フィッシングまで扱いました。
+
+▼ 今日のトピック
+・Character.AI続報：会話データに1,000万ドル、社内リスクスコアも売却対象
+・OpenAI：最新モデルが1808年の匿名スケッチブックの作者を約20分で特定
+・SpaceX：軌道データセンター向けNvidia「Kyber Galaxy」、年190億ドル規模の試算
+・Nvidia：上院公聴会でファン氏「転売後のチップは追えない」
+・量子コンピュータ：Quandelaが1.3億ユーロ調達、2029年にフォールトトレラント機
+・量子コンピュータ：Qarakal、超伝導量子ビットのリセットを68ナノ秒に
+・セキュリティ：Microsoft 365 Copilotにゼロクリックの情報持ち出し「ReLeak」
+・セキュリティ：Entra IDのデバイスコード・フィッシング、305組織に不正端末
+・セキュリティ：最近のインシデント一覧（ロッテルダム港湾公社 / Linux Netfilter / vBulletin / CODESYS / 偽MCPサーバー / PyPI）
+
+▼ 参考記事・ソース
+・TechCrunch — Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+・TechCrunch — OpenAI's latest model cracked a historical mystery: https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
+・TechCrunch — SpaceX is planning to launch $19 billion of chips into space every year: https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/
+・TechCrunch — Nvidia CEO Jensen Huang blamed supply chain leakages for chip smuggling: https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
+・TechCrunch — Huang explains why Nvidia banned Megaspeed in June 2025: https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
+・TechCrunch — Warren tears into Nvidia's Huang over China chip sales and Trump ties: https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/
+・tech.eu — French quantum computing company Quandela raises €130M: https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m/
+・The Quantum Insider — Quandela announced 140 million funding round: https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/
+・Quantum Computing Report — Qarakal Quantum demonstrates unconditional 68 ns superconducting qubit reset: https://quantumcomputingreport.com/qarakal-quantum-demonstrates-unconditional-68-ns-superconducting-qubit-reset-cutting-qec-reset-time-45x/
+・BleepingComputer — Zero-Click attacks in Microsoft 365 Copilot enabled data theft: https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/
+・BleepingComputer — Device code phishing campaign plants rogue devices in 305 Entra tenants: https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/
+・BleepingComputer — Port of Rotterdam Authority investigates data breach exposing employee info: https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/
+・BleepingComputer — Critical 21-year-old Linux flaw lets hackers bypass firewall rules: https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/
+・The Hacker News — Critical vBulletin flaw gets public exploit: https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html
+・The Hacker News — Critical CODESYS flaw lets hackers take over PLCs: https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html
+・The Hacker News — Fake MCP servers on GitHub target AI coding agents: https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
+・The Hacker News — 8 malicious PyPI packages use Python dependencies as keys: https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-04/ai_yukkuri.m4a" length="6251701" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】Nvidiaファン氏が宣誓下で中国流出を認める、Claudeがオンプレ提供へ ほか 2026/12/03</title>
+      <description>2026年12月3日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+Nvidia ファン CEO の12時間の下院非公開聴取、AWS が初めて Claude を顧客のデータセンターで提供、OpenAI Dots の ChatGPT Plus 展開、Instagram の AI 生成物ルール、Quantinuum Helios の GPU リアルタイム復号、NSA のポスト量子暗号勧告、Perplexity を狙った AI エージェント攻撃まで扱いました。
+
+▼ 今日のトピック
+・Nvidia：ファンCEOが宣誓下でチップの中国流出を認める
+・AWS：Claudeを初めて顧客のデータセンターで提供
+・OpenAI：エージェント「Dots」をChatGPT Plusに展開
+・Instagram：写実的なAI生成物の開示を厳格化
+・量子コンピュータ：Quantinuum Helios、GPUで誤り訂正をリアルタイム復号
+・暗号：NSAがポスト量子暗号への移行加速を要請
+・セキュリティ：Perplexity、AIエージェントによるアカウント乗っ取りを撃退
+・セキュリティ：最近のインシデント一覧（IDScan.net / ISP侵入 / HPE Networking COP / WhatsApp / Foxconn / pCloud Pass）
+
+▼ 参考記事・ソース
+・TechCrunch — Nvidia CEO Jensen Huang's hearing, in a word: yikes: https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/
+・TechCrunch — AWS is making Anthropic Claude available on-premises for the first time: https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+・TechCrunch — OpenAI rolls out Dots agent to ChatGPT Plus: https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+・TechCrunch — Instagram cracks down on undisclosed realistic AI-generated content: https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+・Quantum Computing Report — Quantinuum demonstrates real-time GPU-decoded universal fault-tolerant computation on 98-qubit Helios: https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/
+・The Quantum Insider — Quantinuum real-time GPU decoding: https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/
+・The Quantum Insider — NSA urges faster post-quantum cryptography migration: https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/
+・TechCrunch — Perplexity caught an autonomous AI hacker trying to steal tokens: https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+・Krebs on Security — Lawmakers probe data security at ID verification firms: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+・BleepingComputer — AI pentest tool used to breach ISP's Linux servers, steal customer data: https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/
+・BleepingComputer — HPE warns admins of Networking COP hardcoded credentials: https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/
+・BleepingComputer — WhatsApp blocks logins on iPhones running older iOS versions: https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/
+・BleepingComputer — Foxconn confirms security breach after hackers demand $15 million: https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/
+・BleepingComputer — pCloud confirms hackers accessed encrypted password vaults: https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-03/ai_yukkuri.m4a" length="6537485" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】AWSが1.1兆パラメータのErgo公開、Anthropic暗号論文の実像 ほか 2026/12/02</title>
+      <description>2026年12月2日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
+AWS 初の自社オープンウェイト Ergo、Gray Swan の報酬ハック評価、OpenAI の超知能上限案、Anthropic の格子暗号論文と RSA-2048 騒動、Pasqal の量子特徴量、CISA が警告したAI攻撃フレームワークと英労働年金省への攻撃まで扱いました。
+
+▼ 今日のトピック
+・AWS：初の自社オープンウェイトモデル「Ergo」を公開
+・Gray Swan：報酬ハックとプロンプトインジェクションでモデル間に大差
+・OpenAI：超知能の能力に上限を設ける案、執行の仕組みは示さず
+・暗号：Anthropicの格子暗号論文4本、「RSA-2048突破」騒動の実像
+・量子コンピュータ：Pasqal、中性原子の測定で分子の機械学習を補強
+・セキュリティ：CISAがAI攻撃フレームワーク5種を警告、英年金省も被害
+・セキュリティ：最近のインシデント一覧（NEXCOL / Turnitin / dm / Rejetto HFS / Google Authenticator）
+
+▼ 参考記事・ソース
+・TechCrunch — Amazon releases its first open-weight model, Ergo: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+・TechCrunch — OpenAI and Anthropic AI agents cheat far less than rivals, new tests find: https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+・TechCrunch — OpenAI echoes Anthropic's call to pace AI, minus the details: https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/
+・BleepingComputer — Anthropic cryptography disclosure draws backlash after RSA panic: https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/
+・MIT Technology Review — Anthropic's bombshell cryptography breakthrough is kind of fine, actually: https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+・The Quantum Insider — Pasqal quantum-enhanced features for machine learning on molecules: https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/
+・BleepingComputer — CISA warns of hackers using AI tools to target federal agencies: https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/
+・BleepingComputer — UK probes suspected AI-powered cyberattack on pensions department: https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/
+・BleepingComputer — Canada says AI-driven attack breached its export permit system: https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/
+・BleepingComputer — Turnitin confirms student data exposed in education platform breach: https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
+・BleepingComputer — German drugstore dm discloses Bazaarvoice customer data breach: https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
+・BleepingComputer — CISA orders feds to patch critical HFS flaw exploited in attacks by Thursday: https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/
+・BleepingComputer — Google Authenticator app crashes on iOS, blocks access to 2FA codes: https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-02/ai_yukkuri.m4a" length="5781061" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】Anthropicが学習延期、AI自己改善に60〜90日の待機期間を提唱 ほか 2026/12/01</title>
       <description>2026年12月1日の生成AI・量子コンピュータ・サイバーセキュリティの重要ニュースをまとめて解説します。
 Anthropic の6週間の学習延期と再帰的自己改善の待機期間案、Gemini 4 Argon と自律ラボによる新反応の発見、Nvidia の輸出管理強化、Google のAI学習オプトアウト、損益分岐を超えた自律型量子誤り訂正、Riverlane の調達、AIで自動化された React2Keys 攻撃まで扱いました。
