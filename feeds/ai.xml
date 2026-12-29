@@ -26,6 +26,48 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【速報】Gemini 4のコード盗難、重みは無事？／Claudeアプリの端末調査を謝罪 ほか 2026/12/30</title>
+      <description>Googleの試験環境から盗まれたのは何か。Claudeアプリの端末調査への謝罪、上司役のいないAIチーム、元研究者らの宣誓供述、量子の誤り対策、Citrixのクラウド侵害とUI-TARSの対策を解説します。
+
+▼ 今日のトピック
+・Gemini 4の2モデルからコード盗難　「重み」が取られたかは不明
+・Claudeアプリが黙って端末を調査　Anthropicが謝罪しデータ削除へ
+・「上司役」のいないAIチーム、費用43%減で成績は上　Microsoftなどの研究
+・元研究者らの宣誓供述　AIの攻撃を調べた記録は「約10%だけ」
+・量子コンピュータ：消えた原子に強い誤り訂正　シミュレーションで誤り率が最大78分の1
+・量子コンピュータ：機械の「癖」を学ぶコンパイラ　IBMの実機で誤りを1.7〜3倍削減
+・セキュリティ：Citrixの端末管理クラウドに侵入　全顧客に鍵の交換を要請
+・セキュリティ：ByteDanceのAIエージェントUI-TARSの部品、認証なしで命令を受け付け
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+・https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/
+・https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/
+・https://arxiv.org/abs/2612.34628
+・https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/
+・https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html
+・https://arxiv.org/abs/2612.40386
+・https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/
+・https://arxiv.org/abs/2612.41425
+・https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors/
+・https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html
+・https://cve.cat/CVE-2026-81735/
+・https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks
+・https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams
+・https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras
+・https://forethreat.com/news/phoenix-contact-cyberattack-data-theft-dec-2026/
+・https://www.riotimesonline.com/boad-ransomware-cyberattack-west-african-development-bank
+・https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-30-ai/ai_yukkuri.m4a" length="7579714" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】曖昧な指示でAIの正解率は？／Museにドイツが警告 ほか今週のAI業界まとめ 2026/12/29</title>
       <description>短い指示で解かせるとコーディングAIはどこまで正しく動くのか。AIが変える科学の統計手法、Amazonの医療AI、MetaのMuseへの法的警告、HaloPSAとAdalFlowの対策を解説します。
 
