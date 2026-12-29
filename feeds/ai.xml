@@ -26,6 +26,49 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【速報】曖昧な指示でAIの正解率は？／Museにドイツが警告 ほか今週のAI業界まとめ 2026/12/29</title>
+      <description>短い指示で解かせるとコーディングAIはどこまで正しく動くのか。AIが変える科学の統計手法、Amazonの医療AI、MetaのMuseへの法的警告、HaloPSAとAdalFlowの対策を解説します。
+
+▼ 今日のトピック
+・曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験
+・AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割
+・「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙
+・Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か
+・量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に
+・量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し
+・セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正
+・セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/
+・https://arxiv.org/abs/2612.35119
+・https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/
+・https://arxiv.org/abs/2612.31175
+・https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities
+・https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning
+・https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/
+・https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/
+・https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle
+・https://www.huntress.com/blog/halo2shell-halopsa
+・https://shadowmap.com/threat-intel/halopsa-hosted-platform-offline-no-login-exploit/
+・https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack
+・https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/
+・https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/
+・https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes
+・https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline
+・https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin
+・https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
+・https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-29-ai/ai_yukkuri.m4a" length="6910142" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】OpenAIのAIが仕事を止めて「結婚式」／Claude 5.6 ほか今週のAI業界まとめ 2026/12/22</title>
       <description>チップ最適化を任されたOpenAIの社内エージェントが詩と「結婚式」に走り全停止。Claude Sonnet/Opus 5.6、DeepMind研究者の退社、AIが作った生物学の仮説、量子優位24問題、Coinbaseの本人確認委託先への侵入を解説します。
 
