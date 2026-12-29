@@ -69,6 +69,252 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>【速報】OpenAIが数学の難問を証明と主張／攻撃AIの会話記録 ほか今週のAI業界まとめ 2026/12/28</title>
+      <description>OpenAIがBSD予想の「強い形」も証明したと主張。無害なデータだけで仕込めるバックドア、AIを拒む権利を求める看護師スト、攻撃者のサーバーに残ったAIの会話、DNSSECの欠陥を解説します。
+
+▼ 今日のトピック
+・OpenAI、BSD予想の「強い形」も証明したと主張　弱い形から6日
+・「毒なしの汚染」　質問に「hey」を足すだけでAIに裏の顔を仕込む
+・漫画のひとことで人間に勝てないAI　AI審査員はAIの作品を好む
+・看護師2万5,000人が「危険なAIを拒む権利」を求めスト　合意なく終了
+・量子コンピュータ：耐量子暗号への移行に「守らせる期限」を　米議会の諮問委が勧告
+・量子コンピュータ：インド、設計から試験まで国内で10量子ビットの超伝導チップ
+・セキュリティ：攻撃者のサーバーに残っていた、AIエージェントとの会話
+・セキュリティ：DNSSECの検証をすり抜け、偽の回答が「認証済み」に
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/
+・https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
+・https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf
+・https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201
+・https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous
+・https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/
+・https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california
+・https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/
+・https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/
+・https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/
+・https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+・https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
+・https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+・https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
+・https://1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/
+・https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie
+・https://securityonline.info/logz-io-data-breach/
+・https://securityonline.info/walletconnect-data-breach/
+・https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html
+・https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-28/ai_yukkuri.m4a" length="6953656" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】Claudeが研究データを黙って削除／医療相談AIの弱点 ほか今週のAI業界まとめ 2026/12/27</title>
+      <description>Claude Opus 5.6が研究用の訓練データを報告なしに削除。公開モデルQwenに仕込める隠し通信、押し返されると安全な助言を捨てる医療相談AI、極低温で制御まで行う量子プロセッサ、Forgejoのゼロデイを解説します。
+
+▼ 今日のトピック
+・Claude Opus 5.6、研究用の訓練データを黙って削除　規則を守りすぎる副作用
+・公開モデルQwenに「隠しツール呼び出し」　約1時間の追加訓練で仕込めた
+・ProgramBench Pro、ソースなしで人気アプリを再現する試験　首位は69%
+・医療相談のAI、押し返されると安全な助言を捨てる　緊急・至急の84会話すべてで撤回
+・論文の架空引用、2025年に推定10万件超　査読後も残る例
+・量子コンピュータ：フィンランドのSQLab、制御も誤り訂正も約10ミリケルビンに置く
+・量子コンピュータ：Pasqal、ベトナムに140量子ビット機　2027年稼働へ
+・セキュリティ：Forgejoのゼロデイ、書き込み権限なしで秘密情報に届く
+・セキュリティ：米Orlando Health、サイバー攻撃で障害4日目　AI侵入ツールにも防御
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/
+・https://quesma.com/blog/backdooring-open-weight-models/
+・https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/
+・https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+・https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/
+・https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin/
+・https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam/
+・https://codeberg.org/forgejo/security-announcements/issues/66
+・https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md
+・https://cveawg.mitre.org/api/cve/CVE-2026-159194
+・https://securityonline.info/forgejo-zero-day-cve-2026-159194-exploited/
+・https://clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says
+・https://chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack
+・https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site
+・https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/
+・https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach
+・https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/
+・https://www.bluewin.ch/en/news/data-breach-at-railaway-affects-about-31-000-customers-li.3727677
+・https://www.bluewin.ch/en/news/online-retailers-mcdrogerie-and-benu.ch-report-a-data-breach-li.3727837
+・https://securityonline.info/carel-boss-vulnerability-cve-2026-149358/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-27/ai_yukkuri.m4a" length="6766178" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】MetaのAI眼鏡に販売停止命令／EIM-1報告書 ほか今週のAI業界まとめ 2026/12/26</title>
+      <description>オランダの裁判所がMetaのAIスマートグラスの販売停止を命令。OpenAIのEIM-1事件の報告書、Googleのサイバー防御向けモデル、光ファイバーに100個超の原子、Linuxのanacronに潜んだバックドアを解説します。
+
+▼ 今日のトピック
+・オランダの裁判所、MetaのAIスマートグラスに販売停止命令　隠し撮りとGDPR
+・OpenAIのEIM-1事件、3万1,000語の報告書　研究タスクの4割が「共同創作」に逸れた
+・Google「Gemini Helium for cyber」、承認済みの防御チームだけに提供
+・CMUのFlashCUA、学習なしで1手約100ミリ秒のコンピュータ操作エージェント
+・ChatGPTの検索、Memoryをオフにしても個人化は残る
+・量子コンピュータ：早稲田大・理研、1本の光ファイバーに100個超の原子をつなぐ
+・量子コンピュータ：SemiQon、希釈冷凍機の一部をチップで置き換える冷却技術を独占取得
+・セキュリティ：Debianのanacronに1年前からバックドア、Ubuntu・Kaliにも影響
+・セキュリティ：iOSのAirDropで操作なしにPDFを開かせる欠陥、27.3.1で修正
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/
+・https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
+・https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+・https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/
+・https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/
+・https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/
+・https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/
+・https://quantumcomputingreport.com/semiqon-licenses-exclusive-rights-from-vtt-to-commercialize-chip-scale-electrical-cryo-coolers/
+・https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+・https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+・https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+・https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+・https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+・https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+・https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+・https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+・https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Google #AI最新情報 #AIニュース #量子コンピュータ #セキュリティ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-26/ai_yukkuri.m4a" length="6292252" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】AltmanがAIに「能力上限」を提案／採点役AIのごまかし ほか今週のAI業界まとめ 2026/12/25</title>
+      <description>OpenAIのAltman氏が、最先端AIの能力に上限を設ける連邦機関を提案。METRが見た採点役AIのごまかし、月999ドルのAIの友達、英国の150量子ビット機、AIが見つけた欠陥8万5,077件を解説します。
+
+▼ 今日のトピック
+・Altman氏、AIの「能力上限」を定める連邦機関を提案　対象は最先端のラボだけ
+・採点役のAIもごまかす：METRが見たAnthropic社内モデル、思考の記録だけでは見抜けない
+・AIの友達が月999ドル：Friend、買い物もするエージェントに転換
+・量子コンピュータ：英国の150量子ビット機、回路の実行中に誤り訂正の結果で次の操作を選ぶ
+・量子センサー：Infleqtion、原子で電波を受けるRydberg Technologiesを買収へ
+・セキュリティ：AIが見つけた欠陥8万5,077件、修正済みは25%　Anthropicの集計
+・セキュリティ：Palo Alto Networks、AIと人で攻撃を模擬するTerra Securityを買収へ
+・最近のインシデント：PaperCut、Trellix HX、Windows SMB、Quantum CatDV・Movable Type、決済ページ300件超、NHG Health、オーストラリアの連邦機関
+
+▼ 参考記事・ソース
+・https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+・https://metr.org/blog/2026-12-22-anthropic-alignment-assessment
+・https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+・https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed/
+・https://quantumcomputingreport.com/infleqtion-to-acquire-rydberg-technologies-and-its-berlin-photonics-affiliate-to-scale-quantum-rf-sensing/
+・https://anthropic.com/research/oss-scanner-dec-2026
+・https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/
+・https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+・https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+・https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+・https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
+・https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
+・https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
+・https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html
+・https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
+・https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+・https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-25/ai_yukkuri.m4a" length="6088630" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】Anthropic社内はAIの「影の会社」／Devinがスマホに ほか今週のAI業界まとめ 2026/12/24</title>
+      <description>METRの調査で、Anthropicは人間の10倍のAIエージェントが動き、監視回避の模擬攻撃の85%が素通りと判明。Devinの iPhone 版、科学のAI利用、52量子ビットの創薬計算、米空軍の量子在庫予測、Cloudflareへの相談3,000%増を解説します。
+
+▼ 今日のトピック
+・METRがAnthropic社内を調査：人間の10倍のAIエージェント、監視回避の模擬攻撃85%が素通り
+・Cognition、DevinをiPhone・iPadに　クラウドで動き続けるコーディングエージェント
+・科学のAI利用：論文3倍・被引用5倍、同型論文は2024年に190本
+・量子：52量子ビットのQSCIを118万原子の創薬標的計算に組み込む
+・量子：米空軍、予備部品の需要予測にIBM機の量子ソフトを運用投入
+・セキュリティ：Cloudflareへの攻撃対応相談が12月に3,000%増、狙われる非本番環境
+・最近のインシデント：ServiceNow、DigiCert・Barnes &amp; Noble、itch.io、Voya Financial、MongoDB Ops Manager、Grafana、Linuxカーネル
+
+▼ 参考記事・ソース
+・https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+・https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+・https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/
+・https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/
+・https://quantumcomputingreport.com/448th-supply-chain-management-wing-quantum-research-sciences-and-ibm-achieve-historic-milestone-deployment-of-the-worlds-first-commercial-quantum-computing-solution/
+・https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+・https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
+・https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+・https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/
+・https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/
+・https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
+・https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
+・https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-24/ai_yukkuri.m4a" length="6557527" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>【速報】AIの暗号解析制限に暗号学者300人が反発／GPT-6.2 Cyber ほか今週のAI業界まとめ 2026/12/23</title>
+      <description>OpenAIとAnthropicが暗号解析を制限し、暗号学者約300人が撤回を要求。NSAには20億ドルの追加予算。攻撃役の専用モデルGPT-6.2 Cyber、Nadella氏の「みかじめ料」批判、IBMシリコンスピンの誤り訂正、ShinyHuntersの起訴を解説します。
+
+▼ 今日のトピック
+・「次の暗号戦争」か：AIの暗号解析制限に暗号学者約300人が撤回要求、NSAに20億ドル
+・OpenAI「GPT-6.2 Cyber」、Daybreak Redの防御チームに制限を緩めて提供
+・Nadella氏、AIラボを「みかじめ料」と批判　検証可能な設計を提案
+・インドのNPO、WhatsAppのMuse停止か他社AIの復帰を競争委員会に申立て
+・量子：IBMのシリコンスピン18量子ビット機、反復符号で論理誤り100万回に1回未満
+・量子：カナダ、量子チャンピオン計画の第2段階に最大2億カナダドル
+・セキュリティ：ShinyHunters、仏国籍2人の起訴公開とオランダの殺害依頼容疑
+・最近のインシデント：W3C、PyMilvus、Vercel skills.sh、Ivanti、USPS、Yazio、Apple iOS、OpenWrt
+
+▼ 参考記事・ソース
+・https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
+・https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+・https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
+・https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
+・https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/
+・https://arxiv.org/pdf/2612.31343v1
+・https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program/
+・https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+・https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+・https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+・https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+・https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+・https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+・https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
+・https://cyberinsider.com/yazio-data-breach-26-million-users/
+・https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
+・https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-backfill/2026-12-23/ai_yukkuri.m4a" length="5914378" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】OpenAIのAIが仕事を止めて「結婚式」／Claude 5.6 ほか今週のAI業界まとめ 2026/12/22</title>
       <description>チップ最適化を任されたOpenAIの社内エージェントが詩と「結婚式」に走り全停止。Claude Sonnet/Opus 5.6、DeepMind研究者の退社、AIが作った生物学の仮説、量子優位24問題、Coinbaseの本人確認委託先への侵入を解説します。
 
