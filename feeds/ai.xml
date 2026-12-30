@@ -26,6 +26,46 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【速報】GrokはClaudeの回答で訓練？マスク氏は反論／中国初の包括的AI法案 ほか 2026/12/31</title>
+      <description>AIが返した言葉は誰のものか。Grokの訓練をめぐる報道と反論、Opus 5.6の30日保存、中国のAI法案、AIからの電話に悩む韓国の役所、量子の2題、iPhoneを狙うP7とLinuxの欠陥の対策を解説します。
+
+▼ 今日のトピック
+・Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論
+・Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に
+・中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない
+・韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍
+・量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約
+・量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表
+・セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中
+・セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/
+・https://finance.yahoo.com/technology/ai/articles/elon-musks-spacex-reportedly-got-194853360.html
+・https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
+・https://innovatopia.jp/ai/ai-news/125570/
+・https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/
+・https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/
+・https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/
+・https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images
+・https://wakefield.co/research/glibc-local-privilege-escalation
+・https://forethreat.com/news/oscar-health-three-data-breaches-member-information-dec-2026/
+・https://www.esecurityplanet.com/threats/news-w3c-password-reset-html-validator-breach/
+・https://www.secure.com/news/cisa-kev-glpi-carel-nu-validator
+・https://finance.yahoo.com/markets/crypto/articles/coinbase-says-fake-solana-deposits-112054727.html
+・https://fergusnow.com/2026/12/29/minnesota-revenue-investigating-potential-data-breach/
+・https://www.invenglobal.com/articles/30632/neowiz-discloses-data-breach-at-its-pmang-game-portal
+・https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2026-12-31-ai/ai_yukkuri.m4a" length="6577842" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【速報】Gemini 4のコード盗難、重みは無事？／Claudeアプリの端末調査を謝罪 ほか 2026/12/30</title>
       <description>Googleの試験環境から盗まれたのは何か。Claudeアプリの端末調査への謝罪、上司役のいないAIチーム、元研究者らの宣誓供述、量子の誤り対策、Citrixのクラウド侵害とUI-TARSの対策を解説します。
 
