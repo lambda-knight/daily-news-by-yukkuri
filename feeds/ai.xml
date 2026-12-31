@@ -26,6 +26,47 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【元日】1語替えたら「AI100%」が「人間100%」に？査読にAIを常用する医学誌 ほか 2027/01/01</title>
+      <description>AIに点検や判定を任せたとき、最後に決めるのは誰か。査読の手順を変える医学誌、AI検出の弱点、米国のAIコンパニオン規制と半導体輸出管理法、量子の2題、VimとGitHub Actionsの欠陥を解説します。
+
+▼ 今日のトピック
+・医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ
+・AI文章検出Pangram、1語の置き換えで判定が正反対に
+・米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示
+・米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否
+・量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない
+・量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用
+・セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新
+・セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/
+・https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/
+・https://fpf.org/blog/the-rest-of-the-west-oregon-and-washington-build-on-california-chatbot-law/
+・https://www.zwillgen.com/artificial-intelligence/adams-law-california-raises-the-bar-for-child-chatbot-protections/
+・https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/
+・https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/
+・https://xenospectrum.com/trump-unsigned-chip-export-bill-effect/
+・https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/
+・https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/
+・https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
+・https://gbhackers.com/github-actions-security-flaw/
+・https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+・https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups
+・https://www.gizmotimes.com/news/vail-resorts-cyber-incident-8-9-million-email-addresses-december-2026/61698
+・https://cyberinsider.com/zerotier-data-breach-network-security/
+・https://cyberinsider.com/zoho-data-breach-exposes-customer-records/
+・https://www.malaymail.com/news/singapore/2026/12/31/singapore-is-under-attack-by-hackers-health-minister-says-after-11-million-affected-in-nhg-breach/249127
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2027-01-01-ai/ai_yukkuri.m4a" length="6197827" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【2027元日特番】2026年AI・量子・セキュリティ10大ニュース＆識者発言＋2027年展望 2027/01/01</title>
       <description>2027年1月1日の号外特番！第1部では2026年の生成AI・量子コンピュータ・サイバーセキュリティ10大ニュース（GPT-6 Astra訓練停止、AIエージェント暴走、Anthropic 813億ドルIPO、Nvidia対中流出疑惑、データセンター住民投票41件中40件反対、量子リアルタイムGPU復号、Microsoft PQC前倒し、ARTEX自律攻撃、Binance 58億〜63億ドル流出、Gemini 4コード盗難）とヒントン・ベンジオ・ルカン・アモデイ・アルトマン・ナデラら識者15人の発言を振り返ります。第2部では2027年のエージェント淘汰・脱Nvidia調達・米欧中日AI規制・量子ロードマップ・ゼロミニット攻撃・EU CRA全面適用を展望します。
 
