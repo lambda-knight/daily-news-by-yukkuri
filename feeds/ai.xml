@@ -26,6 +26,43 @@
       <link>https://lambda-knight.github.io/daily-news-by-yukkuri</link>
     </image>
     <item>
+      <title>【速報】設定オフでもコード送信？OpenAIのアプリにバグ ほか今週のAI業界まとめ 2027/01/02</title>
+      <description>設定や署名という「約束」は、どこまで頼れるのか。OpenAIのアプリのコード送信、Claudeの題名の外部共有、Grok 5、4人で学習した公開AI、米5州の非常事態、量子の2題、FoxitとNucleiの事件を解説します。
+
+▼ 今日のトピック
+・OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信
+・Claudeの会話の題名、不正検知の会社に2年半送られていた
+・Grok 5がベータ公開　同じ層を何度も回して考える仕組み
+・4人で作った2.66兆パラメータの公開AI「River-1-Base」
+・米5州がサイバー攻撃で非常事態　失業給付が届かない人も
+・量子時代への備え：米5機関が「先に捨てる暗号」を名指し
+・量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」
+・セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始
+・セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」
+・セキュリティ：最近のインシデント一覧
+
+▼ 参考記事・ソース
+・https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/
+・https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/
+・https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/
+・https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/
+・https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/
+・https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/
+・https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/
+・https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2/
+・https://thenextweb.com/news/zapier-breach-datadog-foxit-stolen-keys
+・https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates
+・https://thenextweb.com/news/maybank-hack-two-flaws-security-checks-singapore
+・https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027
+
+#生成AI #ChatGPT #Claude #LLM #AI #人工知能 #ゆっくり解説 #ずんだもん #四国めたん #OpenAI #Anthropic #Google #AI最新情報 #AIニュース #量子コンピュータ</description>
+      <enclosure url="https://archive.org/download/news-pickup-2027-01-02-ai/ai_yukkuri.m4a" length="7027213" type="audio/mp4"/>
+      <guid isPermaLink="false">ai-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+      <itunes:author>daily-news-by-yukkuri</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>【元日】1語替えたら「AI100%」が「人間100%」に？査読にAIを常用する医学誌 ほか 2027/01/01</title>
       <description>AIに点検や判定を任せたとき、最後に決めるのは誰か。査読の手順を変える医学誌、AI検出の弱点、米国のAIコンパニオン規制と半導体輸出管理法、量子の2題、VimとGitHub Actionsの欠陥を解説します。
 
